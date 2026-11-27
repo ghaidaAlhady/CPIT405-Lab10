@@ -1,0 +1,175 @@
+
+/* General Style */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f7f8fc;
+    color: #22283a;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+.wrap {
+    max-width: 1050px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Navigation */
+.top {
+    background-color: #25324a;
+    color: white;
+    padding: 20px;
+}
+
+.top strong {
+    margin-right: 25px;
+}
+
+.top a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+.top a:hover {
+    text-decoration: underline;
+}
+
+/* Heading */
+.hero {
+    padding: 15px 0;
+}
+
+h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 22px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+.muted {
+    color: #6b7280;
+}
+
+/* Layout */
+.grid {
+    display: flex;
+    gap: 15px;
+}
+
+.grid .card {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Cards */
+.card {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* Forms */
+label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    background-color: #2d6ecc;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    margin-top: 12px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #20549e;
+}
+
+button.red {
+    background-color: #b64646;
+}
+
+button.red:hover {
+    background-color: #8d3030;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background-color: #f3f6fc;
+}
+
+td a {
+    color: #2d6ecc;
+}
+
+/* Messages */
+.alert {
+    padding: 12px;
+    margin: 15px 0;
+    background-color: #e6f3e8;
+    color: #245b37;
+    border-radius: 5px;
+}
+
+.alert.error {
+    background-color: #fde8e6;
+    color: #973536;
+}
+
+/* Small Screens */
+@media (max-width: 650px) {
+    .grid {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .wrap {
+        padding: 0 10px;
+    }
+
+    th,
+    td {
+        padding: 6px;
+        font-size: 14px;
+    }
+}
