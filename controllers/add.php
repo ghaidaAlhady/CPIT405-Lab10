@@ -1,6 +1,5 @@
-
 <?php
-// Student: Ghaida Alhadi | Student ID: ADD_YOUR_STUDENT_ID
+// Student: Ghaida Alhadi | Student ID: 2306299
 
 session_start();
 

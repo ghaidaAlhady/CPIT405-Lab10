@@ -1,4 +1,3 @@
-
 <?php
 // Student: Ghaida Alhadi | Student ID: 2306299
 
